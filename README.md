@@ -13,6 +13,7 @@ I'm a software developer in Aarhus, Denmark, finishing my BEng in Software Techn
 - **[AUBar](https://github.com/chrislavdal/aubar) (Human-Centered Design project):** An Android app in Kotlin that helps students choose a Friday bar. I programmed the app, and the project was graded 12, the top grade in Denmark.
 - **[Hollowlight XII](https://github.com/chrislavdal/hollowlight-xii) (course project):** A 2D platformer in Unity and C#, made by three of us. I made one of the five levels, with its traps and light bow.
 - **[Tank Trouble](https://github.com/chrislavdal/tank-trouble) (semester project):** The web interface for a laser-tag game with a real, joystick-controlled tank. I made the web part with a teammate in HTML, CSS and JavaScript, and was Scrum Master for our team of eight.
+- **FinanceTracker (semester project):** A web and mobile app that helps students spot errors in their pay. I worked on the .NET MAUI mobile app with four teammates in a group of nine, and helped run Scrum planning and retrospectives.
 - **Smart Home Control (semester project):** Frontend and controls in C++ with Raspberry Pi, built in a cross-disciplinary team.
 
 ## What I work with
@@ -27,6 +28,21 @@ I'm a software developer in Aarhus, Denmark, finishing my BEng in Software Techn
 ## Away from the keyboard
 
 🏸 Badminton since 2009 &nbsp;·&nbsp; 🧶 Crochet &nbsp;·&nbsp; 🥾 Walked 900 km of the Camino in Spain, solo
+
+## Projects in pictures
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="portfolio/aeroguest.png" alt="Drawn phone screens with a hotel stay and a payment"><br><b>AeroGuest</b><br>The hotel stay on your phone</td>
+<td align="center" width="33%"><img src="portfolio/volaro.png" alt="Two phones with the next training session and a training calendar"><br><b>Volaro</b><br>A month of training on one page</td>
+<td align="center" width="33%"><img src="portfolio/aubar.png" alt="Two phones with nearby Friday bars and a profile"><br><b><a href="https://github.com/chrislavdal/aubar">AUBar</a></b><br>Find a Friday bar and collect visits</td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="portfolio/hollowlight-xii.png" alt="A fairy with a lantern on a dark ledge, and a bow ahead"><br><b><a href="https://github.com/chrislavdal/hollowlight-xii">Hollowlight XII</a></b><br>The light bow in my level</td>
+<td align="center" width="33%"><img src="portfolio/tank-trouble.png" alt="A laptop with the game page and a photo of the tank"><br><b><a href="https://github.com/chrislavdal/tank-trouble">Tank Trouble</a></b><br>Lives and points for a real tank</td>
+<td align="center" width="33%"><img src="portfolio/financetracker.png" alt="A payslip and a drawn phone screen comparing pay"><br><b>FinanceTracker</b><br>Expected pay against actual pay</td>
+</tr>
+</table>
 
 ## Say hi
 
