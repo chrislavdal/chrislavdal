@@ -1,4 +1,4 @@
-![Aarhus skyline at sunset](banner.png)
+![Aarhus skyline](banner.png)
 
 # Hi, I'm Christina 👋
 
@@ -10,7 +10,9 @@ I'm a software developer in Aarhus, Denmark, finishing my BEng in Software Techn
 
 - **AeroGuest (Aug 2025 – Dec 2026):** Software for hotels, first as an intern and then as a student developer. I worked on the native Android app (100,000+ downloads), the guest web app, the hotel portal and payments, and I handled almost all of the Android app's releases from February 2026.
 - **Volaro (bachelor project):** A web app for badminton training, taken from user research to a tested MVP with a project partner. Built with Angular, ASP.NET Core, PostgreSQL and Azure.
-- **Tank Trouble (semester project):** A browser game. I developed the frontend in HTML, CSS and JavaScript, and was Scrum Master for the team.
+- **[AUBar](https://github.com/chrislavdal/aubar) (Human-Centered Design project):** An Android app in Kotlin that helps students choose a Friday bar. I programmed the app, and the project was graded 12, the top grade in Denmark.
+- **[Hollowlight XII](https://github.com/chrislavdal/hollowlight-xii) (course project):** A 2D platformer in Unity and C#, made by three of us. I made one of the five levels, with its traps and light bow.
+- **[Tank Trouble](https://github.com/chrislavdal/tank-trouble) (semester project):** The web interface for a laser-tag game with a real, joystick-controlled tank. I made the web part with a teammate in HTML, CSS and JavaScript, and was Scrum Master for our team of eight.
 - **Smart Home Control (semester project):** Frontend and controls in C++ with Raspberry Pi, built in a cross-disciplinary team.
 
 ## What I work with
@@ -18,7 +20,7 @@ I'm a software developer in Aarhus, Denmark, finishing my BEng in Software Techn
 | | |
 |---|---|
 | **Languages** | C#, TypeScript, JavaScript, Kotlin, Java, SQL, Python, C++ |
-| **Frameworks** | .NET, ASP.NET Core, Angular, Vue |
+| **Frameworks** | .NET, ASP.NET Core, Angular, Vue, Jetpack Compose |
 | **Tools** | Git, GitHub Actions, Docker, Azure, PostgreSQL, Firebase, Android Studio |
 | **AI** | Claude Code, my own Claude skills, GitHub Copilot |
 
